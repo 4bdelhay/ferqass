@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FERQASS: one communication layer for devices and systems</title>
+<meta name="description" content="FERQASS is an early-stage project building a permission-checked communication layer for devices, applications and systems.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#eef2f8;--ink:#0c1530;--soft:#4a5678;--wire:#1f5fe0;--panel:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#070b1a;--ink:#f4f7ff;--soft:#a9b6d3;--wire:#22d3ee;--panel:#101a33}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Space Grotesk",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:56px 22px}
+.name{font-weight:700;letter-spacing:.12em}
+h1{font-size:clamp(2rem,7vw,3.6rem);line-height:1.08;margin:48px 0 16px}
+h2{font-size:1.5rem;margin:64px 0 12px}
+p{color:var(--soft);max-width:62ch}
+code{display:block;background:var(--panel);border:1px solid var(--wire);border-radius:8px;padding:16px;margin:28px 0;overflow-x:auto;white-space:nowrap}
+ol{list-style:none;margin:0 0 0 7px;padding:0;border-left:2px solid var(--wire)}
+li{position:relative;padding:0 0 18px 26px;color:var(--soft)}
+li::before{content:"";position:absolute;left:-8px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--wire)}
+li b{display:block;color:var(--ink)}
+a{color:var(--wire)}
+</style>
+</head>
+<body>
+<main>
+<div class="name">FERQASS</div>
+<h1>One communication layer for devices, applications and systems</h1>
+<p>We are designing a single, permission-checked way to ask systems to do things. Our first focus is IT administration for small offices.</p>
+<code>ferqass printer "print three copies of report.pdf"</code>
+<p>This is the behaviour we are building towards. FERQASS has no released product yet.</p>
+
+<h2>How a request will travel</h2>
+<ol>
+<li><b>Request</b>A command, an API call or, optionally, plain language.</li>
+<li><b>Check</b>The action must match an approved schema.</li>
+<li><b>Authorize</b>Policy decides who may do it and whether to ask for confirmation.</li>
+<li><b>Route</b>The core sends it to the agent on the right endpoint.</li>
+<li><b>Act and record</b>An adapter does the work, then returns and logs the result.</li>
+</ol>
+
+<h2>Where the project stands</h2>
+<p>The concept, proposed architecture and roadmap are defined. Next come the protocol specification, a C core and a first two-node demo. Endpoints will need a compatible agent or adapter.</p>
+
+<h2>Founder</h2>
+<p>FERQASS is founded by Abdelhay Ferqass. If you work in networking, distributed systems or IT administration and want to review the design, write to <a href="mailto:Abdelhayferqass10@gmail.com">Abdelhayferqass10@gmail.com</a> or find me on <a href="https://github.com/4bdelhay">GitHub</a>.</p>
+</main>
+</body>
+</html>
